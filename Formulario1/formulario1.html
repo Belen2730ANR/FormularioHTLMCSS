@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>REGISTRO</h1><br>
+        <form>
+            <h2 style="color: #4a5568;">DATOS DEL PETICIONARIO:</h2><br>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="first-name">FOLIO:</label>
+                    <input type="text" id="first-name">
+                </div>
+                <div class="form-group">
+                </div>
+                <div class="form-group">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="last-name">NOMBRE:</label>
+                    <input type="text" id="last-name">
+                </div>
+                <div class="form-group">
+                    <label for="last-name">APELLIDO MATERNO:</label>
+                    <input type="text" id="last-name">
+                </div>
+                <div class="form-group">
+                    <label for="first-name">APELLIDO PATERNO:</label>
+                    <input type="text" id="first-name">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="last-name">GENERO:</label>
+                    <!--<input type="text" id="last-name">-->
+                    <select>
+                        <option value="masculino">Masculino</option>
+                        <option value="femenino">Femenino</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="first-name">FECHA DE NACIMIENTO:</label>
+                    <input type="date" id="first-name">
+                </div>
+                <div class="form-group">
+                    <label for="last-name">CURP:</label>
+                    <input type="text" id="last-name">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="last-name">CATEGORIA:</label>
+                    <!--<input type="text" id="last-name">-->
+                    <select>
+                        <option value="masculino">Asociación Civil</option>
+                        <option value="femenino">Asociación de Padres de Familia</option>
+                        <option value="otro">Asociación Religiosa</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="last-name">OCUPACIÓN:</label>
+                    <!--<input type="text" id="last-name">-->
+                    <select>
+                        <option value="masculino">Artesanos</option>
+                        <option value="femenino">Comerciantes</option>
+                        <option value="otro">Conductores</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="first-name">SEGURIDAD SOCIAL:</label>
+                    <!--<input type="text" id="first-name">-->
+                    <select>
+                        <option value="masculino">IMSS</option>
+                        <option value="femenino">INSABI</option>
+                        <option value="otro">ISSTE</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="last-name">PROCEDENCIA:</label>
+                    <!--<input type="text" id="last-name">-->
+                    <select>
+                        <option value="masculino">Compromisos del Gobernador </option>
+                        <option value="femenino">Oficialía de Partes </option>
+                        <option value="otro">Secretarías</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                </div>
+                <div class="form-group">
+                </div>
+            </div>
+
+            <h2 style="color: #4a5568;">DATOS DE CONTACTO:</h2><br>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">CORREO:</label>
+                    <input type="email" id="email">
+                </div>
+                <div class="form-group">
+                    <label for="phone-number">TÉLEFONO PARTICULAR:</label>
+                    <input type="tel" id="phone-number">
+                </div>
+                <div class="form-group">
+                    <label for="phone-number">TÉLEFONO CASA:</label>
+                    <input type="tel" id="phone-number">
+                </div>
+            </div>
+
+            <h2 style="color: #4a5568;">DATOS DE DIRECCIÓN:</h2><br>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">CALLE:</label>
+                    <input type="email" id="email">
+                </div>
+                <div class="form-group">
+                    <label for="last-name">NÚMERO:</label>
+                    <input type="text" id="last-name">
+                </div>
+                <div class="form-group">
+                    <label for="post-zip-code">CÓDIGO POSTAL:</label>
+                    <input type="text" id="post-zip-code">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="state-province">LOCALIDAD:</label>
+                    <!--<input type="text" id="state-province">-->
+                    <select>
+                        <option value="masculino">Neblinas</option>
+                        <option value="femenino">Santa Ana de Allende</option>
+                        <option value="otro">El Barrio del Carmen</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="state-province">MUNICIPIO:</label>
+                    <!--<input type="text" id="state-province">-->
+                    <select>
+                        <option value="masculino">Chapulhuacán</option>
+                        <option value="femenino">Pisaflores</option>
+                        <option value="otro">La Misión</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                </div>
+            </div>
+            
+            <h2 style="color: #4a5568;">DATOS DE LA PETICIÓN:</h2><br>
+
+            <div class="form-group full-width">
+                <label for="street-address-2">DESCRIPCION DE LA PETICIÓN:</label>
+                <input type="text" id="street-address-2">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="state-province">RUBRO:</label>
+                    <input type="text" id="state-province">
+                </div>
+                <div class="form-group">
+                    <label for="state-province">CONCEPTO:</label>
+                    <input type="text" id="state-province">
+                </div>
+                <div class="form-group">
+                    <label for="state-province">DIRECCIÓN:</label>
+                    <input type="text" id="state-province">
+                </div>
+            </div>
+
+            <button type="submit" class="register-button">GUARDAR</button>
+        </form>
+    </div>
+</body>
+</html>

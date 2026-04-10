@@ -1,0 +1,279 @@
+/* Estilos Generales y Reseteo */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #691B31; /* Color de fondo similar al de la imagen */
+}
+
+.bg-formulario{
+  font-family: 'Poppins', sans-serif;
+    background-color: #691B31;
+    display: flex;
+    justify-content: center;
+    /*align-items: flex-start; /* Alinea al inicio para que el contenido no quede centrado verticalmente */
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px; /* Añade un poco de padding para que no se pegue a los bordes */
+    box-sizing: border-box; /* Incluye padding y border en el tamaño total */  
+}
+
+
+/* Barra de Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff; /* Fondo blanco para la barra */
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    min-height: 60px; /* Altura mínima para la barra */
+}
+
+/* Parte Izquierda: Logo */
+.navbar-left .logo img {
+    height: 120px; /* Ajusta la altura de tu logo */
+    vertical-align: middle;
+}
+
+/* Parte Central: Título */
+.navbar-center .title {
+    margin: 0;
+    color: #691B31
+; /* Color de texto similar al de "flower obsession" */
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: center;
+    flex-grow: 1; /* Permite que el título ocupe el espacio central */
+}
+
+/* Parte Derecha: Botones de Navegación */
+.navbar-right .nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px; /* Espacio entre los botones */
+}
+
+.navbar-right .nav-links li a {
+    text-decoration: none;
+    color: #6F7271; /* Color de texto para los enlaces */
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-right .nav-links li a:hover {
+    color: #BC955B; /* Color al pasar el ratón, similar al resalte en la imagen */
+}
+
+.navbar-right .nav-links li a i {
+    margin-right: 8px; /* Espacio entre el icono y el texto */
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+        justify-content: center; /* Centra los elementos al envolver */
+        padding: 10px;
+    }
+
+    .navbar-center .title {
+        order: -1; /* Mueve el título arriba en pantallas pequeñas */
+        width: 100%;
+        margin-bottom: 15px;
+        font-size: 1.5em;
+    }
+
+    .navbar-left {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .navbar-right {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar-right .nav-links {
+        flex-direction: column; /* Apila los botones verticalmente */
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .navbar-right .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar-right .nav-links li a {
+        padding: 10px 0;
+        justify-content: center; /* Centra el contenido del botón */
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar-center .title {
+        font-size: 1.2em;
+    }
+
+    .navbar-right .nav-links li a {
+        font-size: 1em;
+        padding: 8px 0;
+    }
+
+    .navbar-left .logo img {
+        height: 30px;
+    }
+}
+
+/* Estilos del Formulario */
+.container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1200px; /* Ajusta el ancho máximo del formulario */
+}
+
+h1 {
+    color: #691B31;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #4a5568;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px; /* Espacio entre los grupos de formulario en la misma fila */
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1; /* Permite que los grupos de formulario ocupen el espacio disponible */
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full-width {
+    flex: none; /* Desactiva flex para que ocupe todo el ancho */
+    width: 100%; /* Asegura que ocupe el 100% del ancho disponible */
+    margin-bottom: 20px; /* Espacio debajo de los campos de ancho completo */
+}
+
+label {
+    margin-bottom: 8px;
+    color: #4a5568;
+    font-weight: bold;
+    font-size: 0.95em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    padding: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 1em;
+    width: calc(100% - 24px); /* Ajusta el ancho para compensar el padding */
+    box-sizing: border-box; /* Asegura que padding no aumente el ancho total */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus {
+    outline: none;
+    border-color: #4299e1; /* Color de borde al enfocar */
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.25); /* Sombra al enfocar */
+}
+
+/* Estilos para el checkbox y su texto */
+.checkbox-group {
+    flex-direction: row; /* Para que el checkbox y el texto estén en la misma fila */
+    align-items: center; /* Alinea verticalmente el checkbox y el texto */
+    margin-bottom: 30px; /* Espacio antes del botón */
+    gap: 10px; /* Espacio entre el checkbox y el label */
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0; /* Reinicia el margen predeterminado del checkbox */
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    margin: 0; /* Reinicia el margen predeterminado de la etiqueta */
+    font-weight: normal; /* El texto de la etiqueta del checkbox no es tan negrita */
+    font-size: 1em;
+    line-height: 1.5; /* Para que el texto largo se vea bien */
+}
+
+.checkbox-group a {
+    color: #4299e1; /* Color azul para los enlaces */
+    text-decoration: none; /* Sin subrayado predeterminado */
+}
+
+.checkbox-group a:hover {
+    text-decoration: underline; /* Subrayado al pasar el mouse */
+}
+
+/* Estilos para el botón de registro */
+.register-button {
+    background-color: #DDC9A3; /* Color de fondo del botón */
+    color: #000000; /* Color del texto del botón */
+    padding: 15px 30px;
+    /*border: none;*/
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Transición suave al pasar el mouse */
+    width: auto; /* Permite que el botón se ajuste a su contenido */
+    display: block; /* Ocupa su propia línea */
+    margin-top: 20px; /* Espacio encima del botón */
+    align-items: left;
+}
+
+.register-button:hover {
+    background-color: white; /* Color de fondo al pasar el mouse */
+}
+
+/* Responsivo básico */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column; /* Apila los campos en pantallas pequeñas */
+        gap: 0; /* Elimina el espacio entre campos apilados */
+    }
+
+    .form-group {
+        margin-bottom: 20px; /* Espacio entre campos apilados */
+    }
+
+    .form-group:last-child {
+        margin-bottom: 0; /* No hay margen inferior en el último campo de una fila */
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    .register-button {
+        width: 100%; /* Botón de ancho completo en pantallas pequeñas */
+    }
+}

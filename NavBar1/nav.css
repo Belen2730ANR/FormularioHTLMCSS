@@ -1,0 +1,112 @@
+/* Barra de Navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff; /* Fondo blanco para la barra */
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    min-height: 60px; /* Altura mínima para la barra */
+}
+
+.navbar-left .logo img {
+    height: 120px; /* Ajusta la altura de tu logo */
+    vertical-align: middle;
+}
+
+.navbar-center .title {
+    margin: 0;
+    color: #691B31;
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.navbar-right .nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar-right .nav-links li a {
+    text-decoration: none;
+    color: #6F7271;
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-right .nav-links li a:hover {
+    color: #BC955B;
+}
+
+.navbar-right .nav-links li a i {
+    margin-right: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .navbar-center .title {
+        order: -1;
+        width: 100%;
+        margin-bottom: 15px;
+        font-size: 1.5em;
+    }
+
+    .navbar-left {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .navbar-right {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar-right .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .navbar-right .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar-right .nav-links li a {
+        padding: 10px 0;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar-center .title {
+        font-size: 1.2em;
+    }
+
+    .navbar-right .nav-links li a {
+        font-size: 1em;
+        padding: 8px 0;
+    }
+
+    .navbar-left .logo img {
+        height: 30px;
+    }
+}

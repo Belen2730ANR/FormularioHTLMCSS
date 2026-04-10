@@ -1,0 +1,271 @@
+:root {
+    /*VARIANTES WINDA*/
+    --primary-color1: #691B31;
+    --primary-color2: #A02142;
+    /*VARIANTES DORADO*/
+    --secondary-color1: #BC955B;
+    --secondary-color2: #DDC9A3;
+    /*VARIANTES GRIS*/
+    --tertiary-color1: #736e66;
+    --tertiary-color2: #e3dfd8;
+    /*NEGRO BLANCO*/
+    --fourth-color1: #000000;
+    --fourth-color2: #ffffff;
+    /*GRADIENT*/
+    --background-gradient-start: #6A2D33; /* Un poco más claro que --primary-color */
+    --background-gradient-end: #451F27; /* Un poco más oscuro que --primary-color */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.bg-body {
+    font-family: 'Poppins', sans-serif bold;
+    display: flex;
+    justify-content: center;
+    /*align-items: center;*/
+    min-height: 100vh;
+    /* Degradado del fondo del body */
+    background-color: var(--primary-color1);
+    color: var(--tertiary-color1); /* Color de texto predeterminado */
+    overflow: hidden; /* Evita barras de desplazamiento si el contenido es demasiado grande */
+}
+
+.container {
+    display: flex;
+    background-color: var(--fourth-color2); /* Fondo del contenedor principal */
+    border-radius: 20px; /* Bordes redondeados */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    max-width: 900px; /* Ancho máximo del contenedor */
+    width: 90%; /* Ancho responsivo */
+    overflow: hidden; /* Oculta cualquier contenido que se desborde */
+    min-height: 550px; /* Altura mínima para el diseño */
+}
+
+.left-panel {
+    flex: 1; /* Ocupa el espacio disponible */
+    /* Degradado del panel izquierdo con los colores principales */
+    background-color:var(--fourth-color2);
+    display: flex;
+    flex-direction: column; /* Organiza los elementos en columna */
+    justify-content: space-between; /* Espacia los elementos verticalmente */
+    align-items: center; /* ¡IMPORTANTE! Centra horizontalmente los elementos hijos */
+    padding: 40px 30px; /* Espaciado interno */
+    position: relative; /* Para posicionar elementos internos con 'absolute' */
+    color: var(--tertiary-color1); /* Color de texto para el panel izquierdo */
+}
+
+.illustration-wrapper {
+    position: relative;
+    width: 100%; /* Ocupa todo el ancho del left-panel */
+    display: flex;
+    justify-content: center; /* Centra horizontalmente el contenido (círculo e imagen) */
+    align-items: center; /* Centra verticalmente el contenido (círculo e imagen) */
+    margin-bottom: 30px;
+    margin-top: 20px;
+    /* Altura máxima para el contenedor de la imagen, ajusta si es necesario */
+    max-height: 250px; /* Limita la altura de esta sección */
+}
+
+.circle {
+    width: 200px; /* Tamaño del círculo */
+    height: 200px; /* Asegura que sea un círculo perfecto */
+    background-color: var(--tertiary-color2); /* Blanco semitransparente */
+    border-radius: 50%; /* Lo convierte en un círculo */
+    position: absolute; /* Permite superponerse a la imagen */
+    z-index: 1; /* Coloca el círculo debajo de la imagen */
+    /* Centra el círculo perfectamente en el illustration-wrapper */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.illustration-image {
+    /* Propiedades para que la imagen se adapte y se centre */
+    max-width: 100%; /* La imagen no excederá el ancho de su contenedor */
+    max-height: 100%; /* La imagen no excederá la altura de su contenedor */
+    width: auto; /* Mantiene la proporción de la imagen */
+    height: auto; /* Mantiene la proporción de la imagen */
+    display: block; /* Elimina espacio extra debajo de la imagen */
+    position: relative;
+    z-index: 2; /* Coloca la imagen por encima del círculo */
+    object-fit: contain; /* Asegura que la imagen completa sea visible sin recortarse */
+}
+
+.description {
+    text-align: center;
+    font-size: 0.9em;
+    line-height: 1.6;
+    opacity: 0.8;
+    color: var(--fourth-color1); /* Color gris para la descripción */ 
+}
+
+.right-panel {
+    flex: 1.2; /* Este panel es un poco más ancho */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos del formulario */
+    justify-content: flex-start; /* Alinea el contenido hacia arriba */
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.welcome-back {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--tertiary-color1);
+    margin-bottom: 40px;
+    align-self: flex-end; /* Alinea "Bienvenido" a la derecha */
+    margin-right: 20px;
+}
+
+.login-form-container {
+    width: 100%;
+    max-width: 300px; /* Ancho máximo del formulario */
+    margin-top: 20px;
+}
+
+    .login-form-container h3 {
+        font-size: 1.5em;
+        margin-bottom: 30px;
+        color: var(--tertiary-color1);
+    }
+
+.input-group {
+    margin-bottom: 25px;
+    text-align: left; /* Alinea el label y el input a la izquierda */
+}
+
+    .input-group label {
+        display: block; /* Cada label en su propia línea */
+        font-size: 0.9em;
+        color: var(--tertiary-color1);
+        margin-bottom: 8px;
+    }
+
+    .input-group input {
+        width: 100%; /* El input ocupa todo el ancho disponible */
+        padding: 12px 15px;
+        border: 1px solid var(--fourth-color2);
+        border-radius: 8px;
+        font-size: 1em;
+        color: var(--text-dark);
+        outline: none; /* Quita el contorno azul al hacer focus */
+        transition: border 0.3s ease;
+        border: var(--primary-color1) 1px solid;
+    }
+
+        .input-group input:focus {
+            border-color: var(--primary-color1); /* Borde de input cambia a color principal al hacer focus */
+        }
+
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-color1);
+    color: var(--fourth-color2);
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+}
+
+    .login-button:hover {
+        background-color: var(--primary-color2);
+    }
+
+.create-account-link,
+.forgot-password-link {
+    display: block; /* Cada enlace en su propia línea */
+    margin-top: 20px;
+    color: var(--secondary-color1); /* Color dorado/beige para los enlaces */
+    text-decoration: none; /* Quita el subrayado */
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+.forgot-password-link {
+    margin-top: 10px;
+}
+
+    .create-account-link:hover,
+    .forgot-password-link:hover {
+        color: var(--primary-color1); /* Hover de los enlaces vuelve al color principal */
+    }
+
+.designer-info {
+    position: absolute; /* Posiciona en relación con el body */
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%); /* Centra horizontalmente */
+    display: flex;
+    align-items: center;
+    font-size: 0.8em;
+    color: var(--tertiary-color1);
+}
+
+.freepik-logo {
+    height: 18px; /* Ajusta el tamaño del logo de Freepik */
+    margin-left: 5px;
+}
+
+/* Ajustes responsivos para pantallas más pequeñas */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Apila los paneles verticalmente */
+        max-width: 400px;
+        min-height: auto;
+    }
+
+    .left-panel {
+        padding: 30px 20px;
+        min-height: 300px;
+    }
+
+    .right-panel {
+        padding: 40px 30px;
+    }
+
+    .welcome-back {
+        align-self: center; /* Centra "Bienvenido" en pantallas pequeñas */
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .designer-info {
+        position: static; /* Vuelve a su flujo normal en pantallas pequeñas */
+        margin-top: 20px;
+        transform: translateX(0);
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .left-panel {
+        padding: 20px;
+    }
+
+    .right-panel {
+        padding: 30px 20px;
+    }
+
+    .login-form-container h3 {
+        font-size: 1.3em;
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        margin-bottom: 20px;
+    }
+
+    .login-button {
+        padding: 12px;
+        font-size: 1em;
+    }
+}

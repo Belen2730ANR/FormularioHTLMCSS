@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-left">
+            <a class="logo">
+                <img src="/login2/logo.png" alt="Logo de la empresa"> 
+            </a>
+        </div>
+        <div class="navbar-center">
+            <h1 class="title">Sistema de Integral de Gestión</h1>
+        </div>
+        <div class="navbar-right">
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="#"><i class="fas fa-tasks"></i> Gestión</a></li>
+                <!--<li><a href="#"><i class="fas fa-user-tie"></i> Gestión Particular</a></li>-->
+                <li><a href="#"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+    <br>
+    <!--FORMULARIO-->
+
+    <div class="bg-formulario">
+        <div class="container">
+            <h1>REGISTRO</h1><br>
+            <h2 style="color: #4a5568;">DATOS DEL PETICIONARIO:</h2><br>
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">APELLIDO PATERNO:</label>
+                        <input type="text" id="first-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">APELLIDO MATERNO:</label>
+                        <input type="text" id="last-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">NOMBRE:</label>
+                        <input type="text" id="last-name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="last-name">GENERO:</label>
+                        <input type="text" id="last-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="first-name">FECHA DE NACIMIENTO:</label>
+                        <input type="text" id="first-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">CURP:</label>
+                        <input type="text" id="last-name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="last-name">SEGURIDAD SOCIAL:</label>
+                        <input type="text" id="last-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone-number">TÉLEFONO CELULAR:</label>
+                        <input type="tel" id="phone-number">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone-number">TÉLEFONO PARTICULAR:</label>
+                        <input type="tel" id="phone-number">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">CORREO:</label>
+                        <input type="email" id="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">MUNICIPIO:</label>
+                        <input type="text" id="last-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="state-province">COLONIA:</label>
+                        <input type="text" id="state-province">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="post-zip-code">CALLE:</label>
+                        <input type="text" id="post-zip-code">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">NÚMERO:</label>
+                        <input type="text" id="last-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="post-zip-code">CÓDIGO POSTAL:</label>
+                        <input type="text" id="post-zip-code">
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="street-address-2">DESCRIPCION DE LA PETICIÓN:</label>
+                    <input type="text" id="street-address-2">
+                </div>
+
+                <button type="submit" class="register-button">GUARDAR</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

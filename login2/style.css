@@ -1,0 +1,193 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Changed background to a solid color from your palette */
+    background-color: #4e232e; 
+    color: #b38e5d; /* Default text color, changed to one of your palette colors */
+}
+
+.login-container {
+    /* Kept background transparent but made sure it's consistent with the palette */
+    background-color: rgba(77, 61, 40, 0.2); /* Using a transparent version of #b38e5d for the background */
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4); /* Darker shadow for contrast */
+    width: 380px;
+    max-width: 90%;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(179, 142, 93, 0.4); /* Subtle border with #b38e5d tint */
+}
+
+.logo {
+    margin-bottom: 25px;
+}
+
+.logo img {
+    display: block;
+    width: 200px; /* Adjust the size as needed */
+    height: auto;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #b38e5d; /* Heading color, changed to #b38e5d */
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    font-weight: normal;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #56242a; /* Icon color, changed to #56242a */
+}
+
+.input-group input {
+    width: calc(100% - 50px);
+    padding: 15px 20px 15px 50px;
+    border: none;
+    border-radius: 5px;
+    /* Input field background, using a lighter transparent version of #b38e5d */
+    background-color: rgba(179, 142, 93, 0.8); 
+    color: #4e232e; /* Input text color, changed to #4e232e */
+    font-size: 1em;
+    outline: none;
+}
+
+.input-group input::placeholder {
+    color: #56242a; /* Placeholder color, changed to #56242a */
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 0.9em;
+}
+
+.remember-me {
+    color: #b38e5d; /* "Remember Me" text color, changed to #b38e5d */
+    cursor: pointer;
+}
+
+.remember-me input {
+    margin-right: 8px;
+    accent-color: #56242a; /* Checkbox accent color, changed to #56242a */
+}
+
+.forgot-password {
+    color: #56242a; /* "Forgot password?" link, changed to #56242a */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+    color: #b38e5d; /* Hover color, changed to #b38e5d */
+}
+
+.login-button {
+    background-color: #56242a; /* Login button background */
+    color: #b38e5d; /* Login button text color, changed to #b38e5d */
+    padding: 15px 0;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 25px;
+}
+
+.login-button:hover {
+    background-color: #4e232e; /* Login button hover background */
+}
+
+.or-login-with {
+    color: #b38e5d; /* "Or login with" text color, changed to #b38e5d */
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.or-login-with::before,
+.or-login-with::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 30%;
+    height: 1px;
+    background-color: #56242a; /* Line color, changed to #56242a */
+}
+
+.or-login-with::before {
+    left: 0;
+}
+
+.or-login-with::after {
+    right: 0;
+}
+
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    /* Social icon background, using a transparent version of #b38e5d */
+    background-color: rgba(179, 142, 93, 0.8); 
+    color: #56242a; /* Social icon color, changed to #56242a */
+    font-size: 1.2em;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #56242a; /* Social icon hover background, changed to #56242a */
+    color: #b38e5d; /* Social icon hover color, changed to #b38e5d */
+}
+
+/* Removed specific social icon colors to adhere to the strict palette */
+/* .social-icon.facebook { color: #1877F2; background-color: rgba(255, 255, 255, 0.9); }
+.social-icon.twitter { color: #1DA1F2; background-color: rgba(255, 255, 255, 0.9); }
+.social-icon.google { color: #DB4437; background-color: rgba(255, 255, 255, 0.9); }
+
+.social-icon.facebook:hover { background-color: #1877F2; color: #fff; }
+.social-icon.twitter:hover { background-color: #1DA1F2; color: #fff; }
+.social-icon.google:hover { background-color: #DB4437; color: #fff; } */
+
+
+.signup-link {
+    color: #b38e5d; /* Sign up link text color, changed to #b38e5d */
+    font-size: 0.9em;
+}
+
+.signup-link a {
+    color: #56242a; /* Sign up link, changed to #56242a */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.signup-link a:hover {
+    color: #b38e5d; /* Sign up link hover, changed to #b38e5d */
+}
